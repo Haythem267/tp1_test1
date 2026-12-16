@@ -12,3 +12,4 @@ print("A--->",lettre_vers_nombre("A"))
 print("B--->",lettre_vers_nombre("B"))
 print("1--->",Nombre_vers_lettre(1))
 
+print("hi")
